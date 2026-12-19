@@ -5,7 +5,7 @@ import type {Config} from '@docusaurus/types';
 
 // Pobierz nazwę organizacji i repozytorium z package.json lub ustaw ręcznie
 const organizationName = 'adiyy2001'; // Nazwa użytkownika lub organizacji GitHub
-const projectName = 'EDA-event-bus'; // Nazwa repozytorium
+const projectName = 'angular-pulse'; // Nazwa repozytorium
 
 const config: Config = {
   title: 'Event Bus Library',
